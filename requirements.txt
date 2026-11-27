@@ -1,0 +1,4 @@
+matplotlib==3.11.1
+pandas==2.3.3
+requests==2.34.2
+streamlit==1.67.0

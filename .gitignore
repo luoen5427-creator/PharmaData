@@ -1,0 +1,29 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 测试缓存
+.pytest_cache/
+.coverage
+
+# 临时导出文件（保留目录占位）
+data/exports/*
+!data/exports/.gitkeep
+
+# 本地 AI 助手规则与私密本地路径配置（仅本地保留）
+GEMINI.md
